@@ -3,11 +3,11 @@
 Seoul (KST) · building and operating 48 live web products end to end.
 I take a workflow from **idea → working product → running unattended**.
 
-| | |
+| Area | What I build |
 |---|---|
 | **Shopping Shorts · SSMaker v3** | Product link → script → voice → captions → 1080×1920 MP4, batch, auto-saved to Google Drive |
 | **Trading · indicators & bots** | TradingView Pine Script, exchange-API bots (Upbit · Bithumb · Binance), risk controls, ops dashboard |
-| **Telegram bots · mini apps · dashboards** | Python bots, React/Next.js mini apps (TMA) and admin panels, payments, scheduled jobs |
+| **Telegram bots · mini apps · web dashboards** | Python bots, Telegram bots + mini app / web dashboard screens, admin panels, payments, scheduled jobs |
 
 ---
 
@@ -27,23 +27,52 @@ Bulk commerce shorts from product links: Coupang, Naver, Toss Shopping and Amazo
 - 23 multilingual channels automated (~450k views), shipped as a Windows app on the Microsoft Store.
 - Hire: [Bulk Shopping Shorts from Links — AI Pipeline (Freelancer.com, $300)](https://www.freelancer.com/service/video_production/bulk-shopping-shorts-from-links-ai-pipeline?frm=changheekim) · [AI product short videos (Contra, $85)](https://contra.com/s/22cWOYRg-ai-product-short-videos-30-40s-for-tik-tok-reels-and-shorts)
 
-## 2 · Trading — Pine Script indicators & exchange bots
+## 2 · Trading — Pine Script indicators, pineoptimizer & exchange bots
 
-TradingView indicators/strategies with webhook alerts feeding exchange-API bots. Self-hosted monitoring UI shows listing signals, exchange connections, WebSocket latency and risk state.
+TradingView Pine Script indicators/strategies with webhook alerts feeding exchange-API bots. Self-hosted monitoring UI shows listing signals, exchange connections, WebSocket latency and risk state.
 
 ![Trading ops dashboard](images/trading-dashboard.jpg)
 
 ![Trading dashboard on phone](images/trading-phone.jpg)
 
+**Pine Script in TradingView** — script editor, strategy on a 1D BTCUSDT chart (built-in *RSI Example* strategy used as a sample):
+
+![TradingView Pine Editor — Pine Script v5 strategy](images/tradingview-pine-editor.jpg)
+
+![TradingView strategy chart — 1D BTCUSDT RSI Example](images/tradingview-strategy-chart.jpg)
+
+*Chart shows TradingView's built-in "RSI Example" strategy on BTCUSDT 1D as a sample script. Past performance does not guarantee future results.*
+
+**pineoptimizer** — a web tool I built that runs your TradingView Pine Script strategy across take-profit / stop-loss / leverage / indicator parameter ranges on historical exchange data, then re-checks the winner on held-out data:
+
+![pineoptimizer — strategy optimization](images/pineoptimizer-optimize.jpg)
+
+![pineoptimizer — example search results with out-of-sample check](images/pineoptimizer-results.jpg)
+
+*Example searches on 4,320 Binance hourly candles (2026-06-16 → 2026-12-13), first 70% in-sample / last 30% out-of-sample. Results above are historical backtests only — past performance does not guarantee future results.*
+
 - Upbit · Bithumb · Binance REST + WebSocket execution; position caps, per-order limits, daily-loss stop, kill-switch.
-- pineoptimizer — TradingView strategy optimizer (Cloudflare Workers).
 - Hire: [Pine Script Indicators & Crypto Trade Bots (Freelancer.com, $400)](https://www.freelancer.com/service/python/pine-script-indicators-and-crypto-trade-bots?frm=changheekim) · [TradingView Pine Script indicator or crypto trading bot (Contra, $290)](https://contra.com/s/lNb3sRBl-trading-view-pine-script-indicator-or-crypto-trading-bot)
 
-## 3 · Telegram bots, mini apps & admin dashboards
+## 3 · Telegram bots, mini apps & web dashboards
 
-Bots that do real work — alerts, orders, subscriptions, payments, support — plus the web screen when chat is not enough.
+Bots that do real work — alerts, orders, subscriptions, payments, support — plus the web screen (mini app / web dashboard) when chat is not enough.
 
-- Telegram bots (Python aiogram / Node), mini apps (TMA) on React / Next.js, admin dashboards.
+**Telegram bot — listing alerts** (exchange listing notices collected from Telegram channels and exchange announcement APIs, latency- and staleness-filtered, then pushed to a Telegram chat):
+
+![Telegram listing-alert bot](images/telegram-alert-bot.jpg)
+
+![Telegram bot profile card — @changhui_whitehat_bot](images/telegram-bot-card.jpg)
+
+**Mini app / web dashboard** for the same listing bot — per-group trade settings (investment, leverage, take-profit, stop-loss), live feed status (Upbit / Bithumb / Binance / Telegram channels, WS latency) and the recent-signal log:
+
+![Mini app / web dashboard — wide](images/miniapp-listing-wide.jpg)
+
+![Mini app / web dashboard — phone](images/miniapp-listing-phone.jpg)
+
+![Mini app / web dashboard — trade settings](images/miniapp-trade-settings.jpg)
+
+- Telegram bots (Python aiogram / Node), mini app / web dashboard screens on React / Next.js, admin dashboards.
 - Backend: REST + WebSocket APIs, Postgres, cron / scheduled jobs, webhooks, Stripe / PayPal / Paddle.
 - Ops: Docker runbook, `.env` template, logging and alerting.
 - Hire: [Telegram Bots, Mini Apps & Web Dashboards (Freelancer.com, $350)](https://www.freelancer.com/service/python/telegram-bots-mini-apps-and-web-dashboards?frm=changheekim) · [Telegram bots, mini apps and admin dashboards (Contra, $350)](https://contra.com/s/kLYmgqXR-telegram-bots-mini-apps-and-admin-dashboards)
