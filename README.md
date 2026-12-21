@@ -79,6 +79,22 @@ Bots that do real work — alerts, orders, subscriptions, payments, support — 
 
 ---
 
-Also building: multi-locale news sites (Next.js), calculators, content pipelines — see the other public repositories on this profile.
+## 4 · Live AI news & data platforms — automated publishing, 24/7
+
+Three production web platforms I built and operate end to end. Each one runs an AI-powered pipeline that ingests real-time news and data, curates and rewrites it, and publishes automatically — with multilingual output and technical SEO for organic traffic.
+
+| Platform | Live | What it covers | Languages |
+|---|---|---|---|
+| **EconoJabis** | [econojabis.com](https://econojabis.com) | Macro & markets briefing — interest rates, KOSPI/equities, FX, real estate, AI industry | KO |
+| **Creator News** | [creator-news.info](https://creator-news.info) | YouTubers, streamers, influencers, K-pop and creator-industry news | KO · EN |
+| **Global Sports Wire** | [gsportswire.cloud](https://gsportswire.cloud) | Global sports wire — football, basketball, NFL, baseball, tennis, golf | KO · EN · ES · JA |
+
+- **AI-powered ingestion → curation → publishing**: real-time news/data collection, AI summarization and rewriting, scheduled and continuous auto-publishing with no manual editing.
+- **Multilingual & technical SEO**: localized editions (up to 4 locales), `hreflang` alternates, Open Graph metadata, JSON-LD structured data and sitemaps.
+- **24/7 live production**: always-on hosting, continuous deployment and monitoring.
+
+---
+
+Also building: calculators, content pipelines — see the other public repositories on this profile.
 
 **Contact:** message me on [Freelancer.com @changheekim](https://www.freelancer.com/u/changheekim) or [Contra](https://contra.com/changhee_kim_urwv4fxw) · replies within the day (KST).
